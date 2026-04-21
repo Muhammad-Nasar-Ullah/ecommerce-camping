@@ -1,8 +1,8 @@
 import React from 'react'
-import { CardBackpackData } from './Carddata/CardBackpackData'
-import { CardTentData } from './Carddata/CardTentdata'
-import { CardKnivesData } from './Carddata/CardKnivesData'
-import { CardClothesData } from './Carddata/CardClothesData'
+import { CardBackpackData } from '../Carddata/CardBackpackData'
+import { CardTentData } from '../Carddata/CardTentdata'
+import { CardKnivesData } from '../Carddata/CardKnivesData'
+import { CardClothesData } from '../Carddata/CardClothesData'
 
 
 const categoryMap = {
@@ -35,7 +35,7 @@ const Cards = (props) => {
             }).map((item, index) => (
                 <div key={index} className='py-5 flex flex-col gap-5'>
                     <div>
-                        <img className='rounded-3xl' src={item.image} alt="" />
+                        <img className='rounded-3xl w-[350px] h-[350px]' src={item.image} alt="" />
                     </div>
 
                     <div className='flex flex-col gap-2'>

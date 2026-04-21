@@ -45,7 +45,7 @@ const Category = () => {
             </div>
 
             <article className='flex justify-between items-center'>
-                <div className='flex justify-center items-center gap-10'>
+                <div className='flex justify-start items-center gap-5'>
 
                     {/* Category Dropdown */}
                     <div className='flex justify-center items-center bg-gray-100 border-2 border-gray-200 py-2 px-4 rounded-full gap-1'>
