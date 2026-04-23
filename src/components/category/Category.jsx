@@ -2,7 +2,7 @@ import React from 'react'
 import Cards from './Cards'
 import { useState } from "react";
 
-const Category = () => {
+const Category = ({ filterQuery }) => {
 
 
     const [openCategory, setOpenCategory] = useState(false);
@@ -45,7 +45,7 @@ const Category = () => {
             </div>
 
             <article className='flex justify-between items-center'>
-                <div className='flex justify-start items-center gap-5'>
+                <div className='flex flex-wrap justify-start items-center gap-5'>
 
                     {/* Category Dropdown */}
                     <div className='flex justify-center items-center bg-gray-100 border-2 border-gray-200 py-2 px-4 rounded-full gap-1'>
@@ -164,7 +164,7 @@ const Category = () => {
             </article>
 
             <article className='flex justify-center items-center' >
-                <Cards category={category} color={color} lowprice={lowprice} highprice={highprice} />
+                <Cards category={category} color={color} lowprice={lowprice} highprice={highprice} filterQuery={filterQuery} />
             </article>
         </section>
     )

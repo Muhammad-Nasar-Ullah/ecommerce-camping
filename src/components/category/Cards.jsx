@@ -29,8 +29,13 @@ const Cards = (props) => {
                 const colorMatch = color === "All Colors" || item.color === color;
                 const numericPrice = parseFloat(item.price.replace('$', ''));
                 const priceMatch = numericPrice >= lowprice && numericPrice <= highprice;
+                const filterQuery = props.filterQuery || "";
+                const querryChange = item.name.toLowerCase().includes(filterQuery.toLowerCase()) ||
+                    item.description.toLowerCase().includes(filterQuery.toLowerCase()) ||
+                    item.color.toLowerCase().includes(filterQuery.toLowerCase());
 
-                return colorMatch && priceMatch;
+
+                return colorMatch && priceMatch && querryChange;
 
             }).map((item, index) => (
                 <div key={index} className='py-5 flex flex-col gap-5'>
